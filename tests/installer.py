@@ -4,7 +4,8 @@ from urllib.request import build_opener,HTTPCookieProcessor
 from urllib.parse import urlencode
 from urllib.error import HTTPError,URLError
 from http.cookiejar import CookieJar
-import subprocess,tempfile,shutil,socket,time,re,json,secrets,os,sys
+import subprocess,tempfile,shutil,socket,time,re,json,secrets,os,sys,hashlib
+from urllib.request import Request
 ROOT=Path(__file__).resolve().parents[1]
 if os.name=='nt':raise SystemExit('Проверка Linux-хостинга запускается в Linux или GitHub Actions.')
 with tempfile.TemporaryDirectory(prefix='mailsender-install-') as tmp:
@@ -57,5 +58,45 @@ with tempfile.TemporaryDirectory(prefix='mailsender-install-') as tmp:
             try:other.open(url+'install.php',timeout=5);raise AssertionError('Повторная установка доступна')
             except HTTPError as error:assert error.code==410
             checks.append('повторная установка закрыта')
+            def request(path='',values=None,expect=200,raw=None,headers=None):
+                data=raw if raw is not None else urlencode(values).encode() if values is not None else None
+                try:response=opener.open(Request(url+path,data=data,headers=headers or {}),timeout=15)
+                except HTTPError as error:response=error
+                result=response.read().decode('utf8')
+                assert response.code==expect,(path,response.code,expect,result[:300])
+                return result
+            request('?action=status',expect=401);request('?action=export&type=queue',expect=401)
+            checks.append('API и экспорт закрыты без входа')
+            body=request();login_csrf=re.search(r'name="login_csrf" value="([^"]+)"',body).group(1)
+            request(values={'email':'owner@example.test','password':password,'login_csrf':'bad'},expect=403)
+            body=request(values={'email':'owner@example.test','password':'bad','login_csrf':login_csrf})
+            assert 'Проверьте данные входа' in body
+            body=request(values={'email':'owner@example.test','password':password,'login_csrf':login_csrf})
+            csrf=json.loads(re.search(r'const CSRF=("[^"]+")',body).group(1));checks.append('вход и проверка пароля/CSRF')
+            status=json.loads(request('?action=status'));assert status['ok']
+            request(values={'action':'pause','csrf':'bad'},expect=403)
+            request('?action=pause',expect=405);request(values={'action':'status'},expect=405)
+            checks.append('методы API и CSRF изменяющих запросов')
+            boundary='fixture-'+secrets.token_hex(12)
+            parts=[]
+            for name,value in [('action','import'),('csrf',csrf)]:
+                parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{name}"\r\n\r\n{value}\r\n')
+            parts.append(f'--{boundary}\r\nContent-Disposition: form-data; name="emails"; filename="fixture.csv"\r\nContent-Type: text/csv\r\n\r\nemail\ncheck-fixture@example.test\ncheck-fixture@example.test\ninvalid-address\n\r\n--{boundary}--\r\n')
+            result=json.loads(request(raw=''.join(parts).encode(),headers={'Content-Type':'multipart/form-data; boundary='+boundary}))
+            assert result['added']==1 and result['duplicates']==1 and result['invalid']==1
+            checks.append('HTTP-импорт, дубли и некорректные адреса')
+            exported=request('?action=export&type=queue');assert exported.count('check-fixture@example.test')==1
+            result=json.loads(request(values={'action':'add_suppression','email':'check-fixture@example.test','csrf':csrf}));assert result['ok']
+            assert 'check-fixture@example.test' in request('?action=export&type=suppression')
+            checks.append('экспорт и стоп-лист сохраняют результат')
+            backup=base/'backup';shutil.copytree(storage,backup)
+            expected=hashlib.sha256((storage/'data/queue.txt').read_bytes()).hexdigest()
+            (storage/'data/queue.txt').write_text('altered@example.test\n')
+            shutil.copyfile(backup/'data/queue.txt',storage/'data/queue.txt')
+            assert hashlib.sha256((storage/'data/queue.txt').read_bytes()).hexdigest()==expected
+            assert 'check-fixture@example.test' in request('?action=export&type=queue')
+            checks.append('восстановление файловой копии и чтение через приложение')
+            result=json.loads(request(values={'action':'logout','csrf':csrf}));assert result['ok']
+            request('?action=status',expect=401);checks.append('выход закрывает API')
             print(json.dumps({'passed':len(checks),'checks':checks,'live_send':False},ensure_ascii=False))
         finally:server.terminate();server.wait(timeout=10)

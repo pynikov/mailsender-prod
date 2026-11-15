@@ -2,12 +2,13 @@
   "product": "MailSender",
   "version": "2.2.0",
   "scope": "исходники Git; не подпись атрибуции и не хеш готового архива",
-  "file_count": 130,
+  "file_count": 133,
   "directory_count": 17,
   "files": {
     ".editorconfig": "fbb87bedc2547f38f12c655e34a4b44f568aa0e5e40d77b14d75bb5a1079a347",
     ".gitattributes": "fe29ebc239d3367881bfa8e3b044edc689c639f8aaaee66c4a94f6f320dee1a5",
     ".github/workflows/documentation.yml": "26fc9ab43f68c9aea5c0458431c832133c086d1f91198bb3752ba32d1a031574",
+    ".github/workflows/publication.yml": "a78819d2bcc33af399ade435118cc0ff1bfb412c6ce744ff2a9b6b70998c133a",
     ".gitignore": "7f9ebd927fd42ff59cbdc390f2d34e52626675a8ce0bc554e2ad088da45bfee6",
     ".htaccess": "01fa8afa0773d1fbbf18ac38d63cffceabd2deaf3fb5eec6827e205c371886a9",
     ".user.ini": "f992b2a0797dba8ce7ab06c178134a09232d5e7f7bde74172b310067e436108b",
@@ -16,7 +17,7 @@
     "INSTALL.html": "3d58147d8bcfbc5d42824524c054000ee8063d04c416b74e064aca95bce7c97a",
     "LICENSE": "21297fdbcf0ce6db1a3ebb8fec8e59956b68a6057d2e1001cd120c1045e863ab",
     "NOTICE": "078ad6e289c78d8e2b570da728d263a091a4d7927de288fd98f7a2e4dcfbc7c2",
-    "README.md": "fd2b472dec772c061c2c82fcaa0dbd8cecd80d3afd92cc7886b113909e95892f",
+    "README.md": "c8ca063c7d5a334de17db943829f30704b35753727d95b4b93e3d3f4e2d14528",
     "SECURITY.md": "68e6615bfe7a65a8b13dc24cf567abbde37eeefdfcac5f22667cbc13615f3685",
     "assets/app.js": "6e7044debb97becf2eebf38b99d39415cd7b836fa01f39bcdac10b567c6d81ba",
     "assets/attribution.css": "e1a93c3c1691cdd41ede90af73fac65d5754a16cf31b133d5c47edb569817903",
@@ -39,7 +40,7 @@
     "docs/FAQ.md": "d56a717e5eeadb6a907319dedf7a210794f5d6427ada1e5d19eee60a05445899",
     "docs/FUNCTIONS.md": "8ea941f1e8d5c50d1656a2eb61813c0c1d6263d58fe0461e505bc572fbc42297",
     "docs/IMPORT.md": "94cc07e188c78d9a9dfde63a8416d3cd94bbd2aa7f13fcb48d88d0b253710d05",
-    "docs/INDEX.md": "851596519ed91d71e35ef847c45b17f751b746c6cf039a58061a8dbd3a1ea379",
+    "docs/INDEX.md": "fe3ac98a290c2a163430839f8f7cc7d22c2490d4f9e435bb2c542a78c033f39f",
     "docs/INSTALL.md": "b1093d4d48f7e96864374737a372b0d1a9ac0ba0c657cfa7548e32fd0b7ea952",
     "docs/LOGS.md": "2ebb3d90c615639d7de732ace9d3710cbc7a97933636f247d541361da3815d8b",
     "docs/OPERATE.md": "5edd06841ac92d3f3e2977b597bace354d9d4cbadb79c453f8323b51e13f6b37",
@@ -53,6 +54,7 @@
     "docs/SUPPLY.md": "fe40cf4eb49cd287a7e20f5ab021c6ce44f8c43d5538aee66e2a16f24555cd79",
     "docs/TECHNOLOGIES.md": "2aebb73142e5c186977d012c2f9eff20d34e42b6a7fddf5319664a1537b194f9",
     "docs/TEMPLATE.md": "fd75fbeafd51cd84dbccf66cc7b8dcc793bd5c91e1431381db4df0ea48225c2b",
+    "docs/TESTING.md": "b3a17f754286a4d97eb14b08c99e8bd1e4b44d016a233882b5ee56e9fe355197",
     "docs/TOOLS.md": "14915fe35d9e90b2fdcc51f93c42e807166ca1281953b0dae9e4b1b7191edee9",
     "docs/assets/data-mobile.svg": "03435d6d12853328c5f3dbb909421f75eef065508e97f748a15dbf61180332dd",
     "docs/assets/data.svg": "a0901797be5d2bdbc2d2bf44d4aa0d98f99e06fc78459e944f68d32bd80d3bb8",
@@ -60,8 +62,8 @@
     "docs/assets/platform.svg": "8a4eeed64b215ec8feef864722d527b810067c44a62a345e2be153faab732927",
     "docs/assets/server-mobile.svg": "da4626a526d1762814560ec244b8924db5b82ae27c3168d5e86958a3c1ea7852",
     "docs/assets/server.svg": "3a66ebf137413ecce8abbb1553b9a55e8ae9bcf0b8a9abd1e1b9bfa90c30537d",
-    "docs/assets/structure-mobile.svg": "3ad75b1333f569db2afce06dd653f31e45c5571c14d39a601c06f768af15e80d",
-    "docs/assets/structure.svg": "1c344be5948cbe81edbe1b7c72afef421a1aeb50375b6d889c553c58e824b091",
+    "docs/assets/structure-mobile.svg": "4aa5f405b5b09798981c179cf8f7c2b075e167fe705d7a4beba160850f7e0809",
+    "docs/assets/structure.svg": "0631a3ee7e22dc34c0a9968863f97efc34987f3a2c3e5d5b447606997072ce39",
     "docs/assets/technologies-mobile.svg": "948171d4b3f48441888fbb19ae6ef075a4b9cc65b3425a318ea91b8831a3c993",
     "docs/assets/technologies.svg": "df02d0c5db6f62f1d5c68601ce7d7763e3de6986148a63775cccaeabd4de406e",
     "docs/assets/technology-logos/LICENSE": "121194741d4a915b9f5890fdd6dd95121f9b1f816517c792358d72d7c838d664",
@@ -125,13 +127,14 @@
     "tests/.htaccess": "fa28d421a28ed9b6f4b997d5119c2b8adbacff6e2dd119a179b71230f9664934",
     "tests/README.md": "f63a5294ee10ebe827ea11a7276f79bf053f49164dfcc79fc1b8c0870ebe0767",
     "tests/documentation.py": "939454de25472a5ad7ba71e2fec15f6f110f19a9c6a69b21fefe9ce41c4a3e8c",
-    "tests/installer.py": "b640fca987c9e8713487942dc7a70595451b6f663f5b100167f5e7dd7d0c1878",
+    "tests/installer.py": "b01b1f29769f988b373930c5025b95e1be11c61e8a961ea7b32c96179127df1f",
     "tests/run.py": "484089e8da94d65a2789e98fd0d6303cc4518a06688e39dedd5eb1813dd884b3",
+    "tools/check_publication.py": "87affd695816eafb084cdbac331714a263c9070ea426df5abf3434e22be78f01",
     "tools/docs_inventory.py": "4e9024a5d825944a76546eb77e45693782fde6716eddffcd122f6bfc7d19707f",
     "tools/package.py": "6660b3b1e95cc0958a8745901162c4ea29192604ecc4024807097e9a6cee4692",
     "unsubscribe.php": "cb5475fe0c49495f9afc1f7cb71463fdbdb88ccdd240254191d4f6d034c635a1"
   },
   "generated_documents": {
-    "docs/FILES.md": "c78461d424557a76f58587944f102acb1428d8d6a3dad29ce7af22aeb2ef5cc8"
+    "docs/FILES.md": "e7d63d3e9f6cc7797c82717dfe7f11204b8e721b5d5fa4e5f88c568ea163fc44"
   }
 }

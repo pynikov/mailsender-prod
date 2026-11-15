@@ -2,17 +2,17 @@
 
 [Индекс](INDEX.md) · [Обзор](../README.md)
 
-130 файлов, 17 каталогов; корень отдельно. Прямые и рекурсивные количества определены по Git и неигнорируемым кандидатам. Рабочие конфигурации, получатели, журналы и архивы поставки не учитываются.
+133 файлов, 17 каталогов; корень отдельно. Прямые и рекурсивные количества определены по Git и неигнорируемым кандидатам. Рабочие конфигурации, получатели, журналы и архивы поставки не учитываются.
 
 <table width="100%"><thead><tr><th align="left" width="550">Каталог</th><th align="left" width="150">Файлов прямо</th><th align="left" width="150">Подкаталогов прямо</th><th align="left" width="150">Файлов рекурсивно</th></tr></thead><tbody>
-<tr><td>.</td><td>19</td><td>12</td><td>130</td></tr>
-<tr><td>.github</td><td>0</td><td>1</td><td>2</td></tr>
-<tr><td>.github/workflows</td><td>2</td><td>0</td><td>2</td></tr>
+<tr><td>.</td><td>19</td><td>12</td><td>133</td></tr>
+<tr><td>.github</td><td>0</td><td>1</td><td>3</td></tr>
+<tr><td>.github/workflows</td><td>3</td><td>0</td><td>3</td></tr>
 <tr><td>assets</td><td>10</td><td>0</td><td>10</td></tr>
 <tr><td>bin</td><td>2</td><td>0</td><td>2</td></tr>
 <tr><td>config</td><td>2</td><td>0</td><td>2</td></tr>
 <tr><td>deploy</td><td>2</td><td>0</td><td>2</td></tr>
-<tr><td>docs</td><td>22</td><td>1</td><td>55</td></tr>
+<tr><td>docs</td><td>23</td><td>1</td><td>56</td></tr>
 <tr><td>docs/assets</td><td>10</td><td>2</td><td>33</td></tr>
 <tr><td>docs/assets/technology-logos</td><td>14</td><td>0</td><td>14</td></tr>
 <tr><td>docs/assets/wdsr</td><td>9</td><td>0</td><td>9</td></tr>
@@ -22,7 +22,7 @@
 <tr><td>screenshots/2.2.0</td><td>14</td><td>0</td><td>14</td></tr>
 <tr><td>templates</td><td>2</td><td>0</td><td>2</td></tr>
 <tr><td>tests</td><td>5</td><td>0</td><td>5</td></tr>
-<tr><td>tools</td><td>3</td><td>0</td><td>3</td></tr>
+<tr><td>tools</td><td>4</td><td>0</td><td>4</td></tr>
 </tbody></table>
 
 ## Полный каталог файлов
@@ -31,6 +31,7 @@
 <tr><td>.editorconfig</td><td>Настройка проекта, лицензия или ресурс</td></tr>
 <tr><td>.gitattributes</td><td>Настройка проекта, лицензия или ресурс</td></tr>
 <tr><td>.github/workflows/documentation.yml</td><td>Настройка проекта, лицензия или ресурс</td></tr>
+<tr><td>.github/workflows/publication.yml</td><td>Настройка проекта, лицензия или ресурс</td></tr>
 <tr><td>.github/workflows/repository-style.yml</td><td>Настройка проекта, лицензия или ресурс</td></tr>
 <tr><td>.gitignore</td><td>Настройка проекта, лицензия или ресурс</td></tr>
 <tr><td>.htaccess</td><td>Настройка проекта, лицензия или ресурс</td></tr>
@@ -80,6 +81,7 @@
 <tr><td>docs/SUPPLY.md</td><td>Постоянная документация</td></tr>
 <tr><td>docs/TECHNOLOGIES.md</td><td>Постоянная документация</td></tr>
 <tr><td>docs/TEMPLATE.md</td><td>Постоянная документация</td></tr>
+<tr><td>docs/TESTING.md</td><td>Постоянная документация</td></tr>
 <tr><td>docs/TOOLS.md</td><td>Постоянная документация</td></tr>
 <tr><td>docs/assets/data-mobile.svg</td><td>Локальная графика</td></tr>
 <tr><td>docs/assets/data.svg</td><td>Локальная графика</td></tr>
@@ -154,6 +156,7 @@
 <tr><td>tests/documentation.py</td><td>Инструмент сборки или проверки</td></tr>
 <tr><td>tests/installer.py</td><td>Инструмент сборки или проверки</td></tr>
 <tr><td>tests/run.py</td><td>Инструмент сборки или проверки</td></tr>
+<tr><td>tools/check_publication.py</td><td>Инструмент сборки или проверки</td></tr>
 
 <tr><td>tools/docs_inventory.py</td><td>Инструмент сборки или проверки</td></tr>
 <tr><td>tools/package.py</td><td>Инструмент сборки или проверки</td></tr>

@@ -3,13 +3,15 @@
 <p align="center"><strong>Управление рассылкой, очередью и почтовыми кампаниями</strong><br>Версия 2.2.0 · Веб-приложение для почтовых кампаний · 15.11.2026</p>
 <p align="center"><a href="https://mailsender.wdsr.ru/">Открыть систему</a> · <a href="https://github.com/pynikov/mailsender-prod/releases/tag/v2.2.0">Скачать установщик</a> · <a href="docs/INSTALL.md">Установка</a> · <a href="docs/INDEX.md">Документация</a></p>
 
-<a id="sections"></a>### Разделы
+<a id="sections"></a>
+
+### Разделы
 
 <table align="center" width="100%">
-<tr><td align="center" width="250"><a href="#overview">📌<br><strong>Обзор</strong></a></td><td align="center" width="250"><a href="#demo">🔑<br><strong>Демонстрация</strong></a></td><td align="center" width="250"><a href="#installation">🛠️<br><strong>Установка</strong></a></td><td align="center" width="250"><a href="#screens">💻<br><strong>Основные экраны</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#architecture">🧭<br><strong>Архитектура</strong></a></td><td align="center" width="250"><a href="#structure">📂<br><strong>Структура</strong></a></td><td align="center" width="250"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="250"><a href="#workspaces">👥<br><strong>Рабочее пространство</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#administration">🔐<br><strong>Администрирование</strong></a></td><td align="center" width="250"><a href="#backend">🔧<br><strong>Компоненты</strong></a></td><td align="center" width="250"><a href="#technologies">🧰<br><strong>Технологии</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>Данные</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#history">🕘<br><strong>История</strong></a></td><td align="center" width="250"><a href="#docs">📚<br><strong>Документация</strong></a></td></tr>
+<tr><td align="center" width="25%"><a href="#overview">📌<br><strong>Описание приложения</strong></a></td><td align="center" width="25%"><a href="#demo">🔑<br><strong>Демонстрация и доступы</strong></a></td><td align="center" width="25%"><a href="#installation">🛠️<br><strong>Установка и обновление</strong></a></td><td align="center" width="25%"><a href="#screens">💻<br><strong>Основные экраны</strong></a></td></tr>
+<tr><td align="center" width="25%"><a href="#architecture">🧭<br><strong>Архитектура комплекса</strong></a></td><td align="center" width="25%"><a href="#structure">📂<br><strong>Структура проекта</strong></a></td><td align="center" width="25%"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="25%"><a href="#workspaces">👥<br><strong>Рабочее пространство</strong></a></td></tr>
+<tr><td align="center" width="25%"><a href="#administration">🔐<br><strong>Установка и администрирование</strong></a></td><td align="center" width="25%"><a href="#backend">🔧<br><strong>Серверная часть</strong></a></td><td align="center" width="25%"><a href="#technologies">🧰<br><strong>Технологии разработки</strong></a></td><td align="center" width="25%"><a href="#database">💾<br><strong>Модель данных</strong></a></td></tr>
+<tr><td align="center" width="25%"><a href="#history">🕘<br><strong>История изменений</strong></a></td><td align="center" width="25%"><a href="#docs">📚<br><strong>Документация</strong></a></td></tr>
 </table>
 <a id="description"></a>
 
@@ -373,9 +375,6 @@ SQL-база и SQL-дамп не нужны. Схема показывает л
 <table width="100%"><thead><tr><th width="330">Документ</th><th width="670">Назначение</th></tr></thead><tbody><tr><td><a href="docs/INDEX.md">Индекс документации</a></td><td>Все руководства и каталоги</td></tr><tr><td><a href="INSTALL.html">Установка</a></td><td>Требования, мастер и восстановление</td></tr><tr><td><a href="help.html">Руководство</a></td><td>Работа с разделами системы</td></tr><tr><td><a href="SECURITY.md">Безопасность</a></td><td>Правила доступа и сообщения об уязвимостях</td></tr><tr><td><a href="docs/SUPPLY.md">Состав выпуска</a></td><td>Архивы, подпись и контрольные суммы</td></tr></tbody></table>
 
 ---
-
-<p align="center"><a href="https://wdsr.ru/">Создание сайтов WDSR.RU</a></p>
-<p align="center">© 2026 Общество с ограниченной ответственностью «Веб Девелопмент Систем Рус»<br>ИНН 5043091883 · КПП 504301001 · ОГРН 1255000092995</p>
 
 <!-- wdsr-attribution:start -->
 
