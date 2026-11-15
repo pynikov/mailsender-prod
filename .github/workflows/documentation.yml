@@ -1,0 +1,27 @@
+name: Проверки MailSender и установщика
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    name: Документация подпись и чистая установка
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Получить исходники
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Подготовить Python
+        uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Подготовить PHP
+        uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962
+        with:
+          php-version: '8.3'
+          extensions: curl, openssl, mbstring
+          coverage: none
+      - name: Проверить исходники и мастер
+        run: python tests/run.py
+      - name: Проверить синтаксис PHP
+        run: find . -name '*.php' -print0 | xargs -0 -n1 php -l

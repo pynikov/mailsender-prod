@@ -1,0 +1,14 @@
+/config.php
+/config/installed.json
+/config/install.lock
+/config/.installed-*
+/var/
+/data/
+*.log
+*.zip
+*.tar.gz
+.env
+
+__pycache__/
+*.pyc
+artifacts/

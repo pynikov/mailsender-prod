@@ -1,0 +1,10 @@
+{
+  "product": "MailSender",
+  "version": "2.2.0",
+  "files": {
+    "LICENSE": "21297fdbcf0ce6db1a3ebb8fec8e59956b68a6057d2e1001cd120c1045e863ab",
+    "NOTICE": "078ad6e289c78d8e2b570da728d263a091a4d7927de288fd98f7a2e4dcfbc7c2",
+    "includes/attribution.php": "da01cc2ec5b64b6b5d98914a3845a5f721290221630666f5b672dedabe8b86f0",
+    "assets/attribution.css": "e1a93c3c1691cdd41ede90af73fac65d5754a16cf31b133d5c47edb569817903"
+  }
+}

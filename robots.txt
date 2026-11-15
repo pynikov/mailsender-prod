@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /?view=
+Disallow: /?action=
+Disallow: /install.php
+Disallow: /unsubscribe.php
+Disallow: /download-release.php
+Disallow: /config/
+Disallow: /includes/
+Disallow: /resources/
+Disallow: /var/
