@@ -130,11 +130,11 @@
     "tests/installer.py": "b01b1f29769f988b373930c5025b95e1be11c61e8a961ea7b32c96179127df1f",
     "tests/run.py": "484089e8da94d65a2789e98fd0d6303cc4518a06688e39dedd5eb1813dd884b3",
     "tools/check_publication.py": "87affd695816eafb084cdbac331714a263c9070ea426df5abf3434e22be78f01",
-    "tools/docs_inventory.py": "4e9024a5d825944a76546eb77e45693782fde6716eddffcd122f6bfc7d19707f",
+    "tools/docs_inventory.py": "c45be57f0faca49e65a31b8a4933301916983ad5bdb123c13b733ad25698f28c",
     "tools/package.py": "6660b3b1e95cc0958a8745901162c4ea29192604ecc4024807097e9a6cee4692",
     "unsubscribe.php": "cb5475fe0c49495f9afc1f7cb71463fdbdb88ccdd240254191d4f6d034c635a1"
   },
   "generated_documents": {
-    "docs/FILES.md": "e7d63d3e9f6cc7797c82717dfe7f11204b8e721b5d5fa4e5f88c568ea163fc44"
+    "docs/FILES.md": "a7cc075f057d7fe17980ef5d85e347a7c361ffbada3bdfed9c0dc1f8ef97d66f"
   }
 }
