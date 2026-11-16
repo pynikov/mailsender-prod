@@ -87,32 +87,32 @@
 <tr><td>docs/UI_MAP.json</td><td>Реестр, схема или справочное наполнение: UI_MAP</td></tr>
 <tr><td>docs/assets/data-mobile.svg</td><td>Схема продукта/структуры/данных: data-mobile</td></tr>
 <tr><td>docs/assets/data.svg</td><td>Схема продукта/структуры/данных: data</td></tr>
-<tr><td>docs/assets/menu/01-mobile.svg</td><td>Мобильная графическая кнопка: 📌 Описание приложения</td></tr>
-<tr><td>docs/assets/menu/01.svg</td><td>Графическая кнопка: 📌 Описание приложения</td></tr>
-<tr><td>docs/assets/menu/02-mobile.svg</td><td>Мобильная графическая кнопка: 🔑 Демонстрация и доступ</td></tr>
-<tr><td>docs/assets/menu/02.svg</td><td>Графическая кнопка: 🔑 Демонстрация и доступ</td></tr>
-<tr><td>docs/assets/menu/03-mobile.svg</td><td>Мобильная графическая кнопка: 🛠️ Установка и обновление</td></tr>
-<tr><td>docs/assets/menu/03.svg</td><td>Графическая кнопка: 🛠️ Установка и обновление</td></tr>
-<tr><td>docs/assets/menu/04-mobile.svg</td><td>Мобильная графическая кнопка: 💻 Основные экраны</td></tr>
-<tr><td>docs/assets/menu/04.svg</td><td>Графическая кнопка: 💻 Основные экраны</td></tr>
+<tr><td>docs/assets/menu/01-mobile.svg</td><td>Мобильная графическая кнопка: 📌 Обзор</td></tr>
+<tr><td>docs/assets/menu/01.svg</td><td>Графическая кнопка: 📌 Обзор</td></tr>
+<tr><td>docs/assets/menu/02-mobile.svg</td><td>Мобильная графическая кнопка: 🔑 Демо</td></tr>
+<tr><td>docs/assets/menu/02.svg</td><td>Графическая кнопка: 🔑 Демо</td></tr>
+<tr><td>docs/assets/menu/03-mobile.svg</td><td>Мобильная графическая кнопка: 🛠️ Установка</td></tr>
+<tr><td>docs/assets/menu/03.svg</td><td>Графическая кнопка: 🛠️ Установка</td></tr>
+<tr><td>docs/assets/menu/04-mobile.svg</td><td>Мобильная графическая кнопка: 💻 Экраны</td></tr>
+<tr><td>docs/assets/menu/04.svg</td><td>Графическая кнопка: 💻 Экраны</td></tr>
 <tr><td>docs/assets/menu/05-mobile.svg</td><td>Мобильная графическая кнопка: 🧭 Архитектура</td></tr>
 <tr><td>docs/assets/menu/05.svg</td><td>Графическая кнопка: 🧭 Архитектура</td></tr>
-<tr><td>docs/assets/menu/06-mobile.svg</td><td>Мобильная графическая кнопка: 📂 Структура проекта</td></tr>
-<tr><td>docs/assets/menu/06.svg</td><td>Графическая кнопка: 📂 Структура проекта</td></tr>
+<tr><td>docs/assets/menu/06-mobile.svg</td><td>Мобильная графическая кнопка: 📂 Структура</td></tr>
+<tr><td>docs/assets/menu/06.svg</td><td>Графическая кнопка: 📂 Структура</td></tr>
 <tr><td>docs/assets/menu/07-mobile.svg</td><td>Мобильная графическая кнопка: 🌐 Публичная часть</td></tr>
 <tr><td>docs/assets/menu/07.svg</td><td>Графическая кнопка: 🌐 Публичная часть</td></tr>
-<tr><td>docs/assets/menu/08-mobile.svg</td><td>Мобильная графическая кнопка: 👥 Рабочее пространство владельца</td></tr>
-<tr><td>docs/assets/menu/08.svg</td><td>Графическая кнопка: 👥 Рабочее пространство владельца</td></tr>
-<tr><td>docs/assets/menu/09-mobile.svg</td><td>Мобильная графическая кнопка: 🔐 Администрирование</td></tr>
-<tr><td>docs/assets/menu/09.svg</td><td>Графическая кнопка: 🔐 Администрирование</td></tr>
-<tr><td>docs/assets/menu/10-mobile.svg</td><td>Мобильная графическая кнопка: 🔧 Серверная часть</td></tr>
-<tr><td>docs/assets/menu/10.svg</td><td>Графическая кнопка: 🔧 Серверная часть</td></tr>
+<tr><td>docs/assets/menu/08-mobile.svg</td><td>Мобильная графическая кнопка: 👥 Кабинеты</td></tr>
+<tr><td>docs/assets/menu/08.svg</td><td>Графическая кнопка: 👥 Кабинеты</td></tr>
+<tr><td>docs/assets/menu/09-mobile.svg</td><td>Мобильная графическая кнопка: 🔐 Управление</td></tr>
+<tr><td>docs/assets/menu/09.svg</td><td>Графическая кнопка: 🔐 Управление</td></tr>
+<tr><td>docs/assets/menu/10-mobile.svg</td><td>Мобильная графическая кнопка: 🔧 Компоненты</td></tr>
+<tr><td>docs/assets/menu/10.svg</td><td>Графическая кнопка: 🔧 Компоненты</td></tr>
 <tr><td>docs/assets/menu/11-mobile.svg</td><td>Мобильная графическая кнопка: 🧰 Технологии</td></tr>
 <tr><td>docs/assets/menu/11.svg</td><td>Графическая кнопка: 🧰 Технологии</td></tr>
-<tr><td>docs/assets/menu/12-mobile.svg</td><td>Мобильная графическая кнопка: 💾 Данные и связи</td></tr>
-<tr><td>docs/assets/menu/12.svg</td><td>Графическая кнопка: 💾 Данные и связи</td></tr>
-<tr><td>docs/assets/menu/13-mobile.svg</td><td>Мобильная графическая кнопка: 🕘 История изменений</td></tr>
-<tr><td>docs/assets/menu/13.svg</td><td>Графическая кнопка: 🕘 История изменений</td></tr>
+<tr><td>docs/assets/menu/12-mobile.svg</td><td>Мобильная графическая кнопка: 💾 Данные</td></tr>
+<tr><td>docs/assets/menu/12.svg</td><td>Графическая кнопка: 💾 Данные</td></tr>
+<tr><td>docs/assets/menu/13-mobile.svg</td><td>Мобильная графическая кнопка: 🕘 История</td></tr>
+<tr><td>docs/assets/menu/13.svg</td><td>Графическая кнопка: 🕘 История</td></tr>
 <tr><td>docs/assets/menu/14-mobile.svg</td><td>Мобильная графическая кнопка: 📚 Документация</td></tr>
 <tr><td>docs/assets/menu/14.svg</td><td>Графическая кнопка: 📚 Документация</td></tr>
 <tr><td>docs/assets/platform-mobile.svg</td><td>Схема продукта/структуры/данных: platform-mobile</td></tr>
