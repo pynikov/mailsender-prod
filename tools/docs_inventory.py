@@ -98,7 +98,11 @@ text+=f'{len(files)} файлов, {len(dirs)} каталогов; корень 
 text+=table(['Каталог','Файлов прямо','Подкаталогов прямо','Файлов рекурсивно'],rows,[550,150,150,150])
 text+='\n## Полный каталог файлов\n\n'
 purposes={'.php':'Исполняемый PHP-компонент','.py':'Инструмент сборки или проверки','.md':'Постоянная документация','.svg':'Локальная графика','.jpg':'Оригинальный снимок интерфейса','.css':'Стили интерфейса','.js':'Клиентская логика','.json':'Машинный реестр','.html':'Самостоятельная HTML-страница'}
-text+=table(['Путь','Назначение'],[[f,describe(f)] for f in files],[330,670])
+text += '<table width="100%"><thead><tr><th width="330" align="left">Путь</th><th width="670" align="left">Назначение</th></tr></thead><tbody>\n'
+for name in files:
+    label = html.escape(name)
+    text += f'<tr><td align="left" valign="top"><a href="../{html.escape(name, quote=True)}">{label}</a></td><td align="left" valign="top">{html.escape(describe(name))}</td></tr>\n'
+text += '</tbody></table>\n' 
 text=reference_widths(text)
 payload={'product':'MailSender','version':'2.2.0','scope':'исходники Git; не подпись атрибуции и не хеш готового архива','file_count':len(files),'directory_count':len(dirs),'files':{f:hashlib.sha256((ROOT/f).read_bytes()).hexdigest() for f in files if f not in names},'generated_documents':{'docs/FILES.md':hashlib.sha256(text.encode('utf8')).hexdigest()}}
 outputs={'docs/FILES.md':text,'docs/RELEASE-MANIFEST.json':json.dumps(payload,ensure_ascii=False,indent=2)+'\n'}
