@@ -1,4 +1,5 @@
 """Реестр исходников и документационные суммы без изменения подписи атрибуции."""
+from reference_tables import reference_widths
 from pathlib import Path,PurePosixPath
 import subprocess,json,hashlib,html,sys
 ROOT=Path(__file__).resolve().parents[1]
@@ -98,6 +99,7 @@ text+=table(['Каталог','Файлов прямо','Подкаталого�
 text+='\n## Полный каталог файлов\n\n'
 purposes={'.php':'Исполняемый PHP-компонент','.py':'Инструмент сборки или проверки','.md':'Постоянная документация','.svg':'Локальная графика','.jpg':'Оригинальный снимок интерфейса','.css':'Стили интерфейса','.js':'Клиентская логика','.json':'Машинный реестр','.html':'Самостоятельная HTML-страница'}
 text+=table(['Путь','Назначение'],[[f,describe(f)] for f in files],[330,670])
+text=reference_widths(text)
 payload={'product':'MailSender','version':'2.2.0','scope':'исходники Git; не подпись атрибуции и не хеш готового архива','file_count':len(files),'directory_count':len(dirs),'files':{f:hashlib.sha256((ROOT/f).read_bytes()).hexdigest() for f in files if f not in names},'generated_documents':{'docs/FILES.md':hashlib.sha256(text.encode('utf8')).hexdigest()}}
 outputs={'docs/FILES.md':text,'docs/RELEASE-MANIFEST.json':json.dumps(payload,ensure_ascii=False,indent=2)+'\n'}
 # Схемы строятся по тому же набору путей, что полный каталог.
