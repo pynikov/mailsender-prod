@@ -96,53 +96,11 @@ MailSender помогает подготовить рассылку, прове�
 <a href="screenshots/2.2.0/entry-desktop.jpg"><img src="screenshots/2.2.0/entry-desktop.jpg" width="900" alt="Главная страница — MailSender 2.2.0"></a>
 </details>
 
-<details><summary>🖥️ Отправка</summary>
-
-**Роль:** Посетитель обзора. **Состояние:** Кампания на паузе; 195 имитаций. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
-
-<a href="screenshots/2.2.0/send-desktop.jpg"><img src="screenshots/2.2.0/send-desktop.jpg" width="900" alt="Отправка — MailSender 2.2.0"></a>
-</details>
-
 <details><summary>🖥️ Импорт</summary>
 
 **Роль:** Посетитель обзора. **Состояние:** Форма загрузки заблокирована. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
 
 <a href="screenshots/2.2.0/import-desktop.jpg"><img src="screenshots/2.2.0/import-desktop.jpg" width="900" alt="Импорт — MailSender 2.2.0"></a>
-</details>
-
-<details><summary>🖥️ Настройки</summary>
-
-**Роль:** Посетитель обзора. **Состояние:** Лимиты и прогрев доступны для чтения. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
-
-<a href="screenshots/2.2.0/settings-desktop.jpg"><img src="screenshots/2.2.0/settings-desktop.jpg" width="900" alt="Настройки — MailSender 2.2.0"></a>
-</details>
-
-<details><summary>🖥️ Письмо</summary>
-
-**Роль:** Посетитель обзора. **Состояние:** Отправитель и содержание учебного письма. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
-
-<a href="screenshots/2.2.0/template-desktop.jpg"><img src="screenshots/2.2.0/template-desktop.jpg" width="900" alt="Письмо — MailSender 2.2.0"></a>
-</details>
-
-<details><summary>🖥️ Журнал и экспорт</summary>
-
-**Роль:** Посетитель обзора. **Состояние:** Семь типов выгрузки. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
-
-<a href="screenshots/2.2.0/logs-desktop.jpg"><img src="screenshots/2.2.0/logs-desktop.jpg" width="900" alt="Журнал и экспорт — MailSender 2.2.0"></a>
-</details>
-
-<details><summary>🖥️ Инструменты</summary>
-
-**Роль:** Посетитель обзора. **Состояние:** Изменяющие операции отключены. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
-
-<a href="screenshots/2.2.0/tools-desktop.jpg"><img src="screenshots/2.2.0/tools-desktop.jpg" width="900" alt="Инструменты — MailSender 2.2.0"></a>
-</details>
-
-<details><summary>🖥️ Инструменты на телефоне</summary>
-
-**Роль:** Посетитель обзора. **Состояние:** Мобильная компоновка 390 px. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
-
-<a href="screenshots/2.2.0/tools-mobile.jpg"><img src="screenshots/2.2.0/tools-mobile.jpg" width="900" alt="Инструменты на телефоне — MailSender 2.2.0"></a>
 </details>
 
 <details><summary>🖥️ Предпросмотр письма</summary>
@@ -152,89 +110,21 @@ MailSender помогает подготовить рассылку, прове�
 <a href="screenshots/2.2.0/preview-mobile.jpg"><img src="screenshots/2.2.0/preview-mobile.jpg" width="900" alt="Предпросмотр письма — MailSender 2.2.0"></a>
 </details>
 
-<details><summary>🖥️ Главная на телефоне</summary>
+<details><summary>🖥️ Отправка</summary>
 
-**Роль:** Посетитель. **Состояние:** Описание и вход в обзор при ширине 390 px. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
+**Роль:** Посетитель обзора. **Состояние:** Кампания на паузе; 195 имитаций. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
 
-<a href="screenshots/2.2.0/entry-mobile.jpg"><img src="screenshots/2.2.0/entry-mobile.jpg" width="900" alt="Главная на телефоне — MailSender 2.2.0"></a>
+<a href="screenshots/2.2.0/send-desktop.jpg"><img src="screenshots/2.2.0/send-desktop.jpg" width="900" alt="Отправка — MailSender 2.2.0"></a>
 </details>
 
-<details><summary>🖥️ Начало установки</summary>
+<details><summary>🖥️ Журнал и экспорт</summary>
 
-**Роль:** Установщик. **Состояние:** Отдельный стенд; рабочие данные не используются. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
+**Роль:** Посетитель обзора. **Состояние:** Семь типов выгрузки. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
 
-<a href="screenshots/2.2.0/install-welcome.jpg"><img src="screenshots/2.2.0/install-welcome.jpg" width="900" alt="Начало установки — MailSender 2.2.0"></a>
+<a href="screenshots/2.2.0/logs-desktop.jpg"><img src="screenshots/2.2.0/logs-desktop.jpg" width="900" alt="Журнал и экспорт — MailSender 2.2.0"></a>
 </details>
 
-<details><summary>🖥️ Проверка хостинга</summary>
-
-**Роль:** Установщик. **Состояние:** Отдельный стенд; рабочие данные не используются. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
-
-<a href="screenshots/2.2.0/install-requirements.jpg"><img src="screenshots/2.2.0/install-requirements.jpg" width="900" alt="Проверка хостинга — MailSender 2.2.0"></a>
-</details>
-
-<details><summary>🖥️ Параметры установки</summary>
-
-**Роль:** Установщик. **Состояние:** Отдельный стенд; рабочие данные не используются. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
-
-<a href="screenshots/2.2.0/install-settings.jpg"><img src="screenshots/2.2.0/install-settings.jpg" width="900" alt="Параметры установки — MailSender 2.2.0"></a>
-</details>
-
-<details><summary>🖥️ Создание владельца</summary>
-
-**Роль:** Установщик. **Состояние:** Отдельный стенд; рабочие данные не используются. Версия 2.2.0, 15.11.2026. Снимок окна браузера; длинные формы продолжаются ниже видимой области.
-
-<a href="screenshots/2.2.0/install-owner.jpg"><img src="screenshots/2.2.0/install-owner.jpg" width="900" alt="Создание владельца — MailSender 2.2.0"></a>
-</details>
-
-[Полная карта экранов и состояний](docs/SCREENS.md).
-
-
-
----
-
-
-### Панель владельца собственной установки
-
-Учебная установка версии 2.2.0: шесть рабочих разделов владельца с доступными действиями. Внешняя отправка отключена.
-
-<details><summary><strong>👤 Отправка — владелец</strong></summary>
-
-<p align="center"><a href="screenshots/2.2.0/owner/send-1440.png"><img src="screenshots/2.2.0/owner/send-1440.png" width="900" alt="MailSender 2.2.0 — Отправка владельца на отдельной учебной установке"></a></p>
-
-</details>
-
-<details><summary><strong>👤 Импорт — владелец</strong></summary>
-
-<p align="center"><a href="screenshots/2.2.0/owner/import-1440.png"><img src="screenshots/2.2.0/owner/import-1440.png" width="900" alt="MailSender 2.2.0 — Импорт владельца на отдельной учебной установке"></a></p>
-
-</details>
-
-<details><summary><strong>👤 Настройки — владелец</strong></summary>
-
-<p align="center"><a href="screenshots/2.2.0/owner/settings-1440.png"><img src="screenshots/2.2.0/owner/settings-1440.png" width="900" alt="MailSender 2.2.0 — Настройки владельца на отдельной учебной установке"></a></p>
-
-</details>
-
-<details><summary><strong>👤 Письмо — владелец</strong></summary>
-
-<p align="center"><a href="screenshots/2.2.0/owner/template-1440.png"><img src="screenshots/2.2.0/owner/template-1440.png" width="900" alt="MailSender 2.2.0 — Письмо владельца на отдельной учебной установке"></a></p>
-
-</details>
-
-<details><summary><strong>👤 Журнал и экспорт — владелец</strong></summary>
-
-<p align="center"><a href="screenshots/2.2.0/owner/logs-1440.png"><img src="screenshots/2.2.0/owner/logs-1440.png" width="900" alt="MailSender 2.2.0 — Журнал и экспорт владельца на отдельной учебной установке"></a></p>
-
-</details>
-
-<details><summary><strong>👤 Инструменты — владелец</strong></summary>
-
-<p align="center"><a href="screenshots/2.2.0/owner/tools-1440.png"><img src="screenshots/2.2.0/owner/tools-1440.png" width="900" alt="MailSender 2.2.0 — Инструменты владельца на отдельной учебной установке"></a></p>
-
-</details>
-
-[Все изображения, формы входа, подтверждения и мобильные экраны](docs/SCREENS.md) · [Карта интерфейса](docs/UI_MAP.json).
+[Все экраны кампании, панели владельца и установщика](docs/SCREENS.md).
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
