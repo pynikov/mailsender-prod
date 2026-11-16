@@ -1,17 +1,37 @@
 <p align="center"><img src="assets/mailsender-logo.svg" width="112" alt="Логотип MailSender"></p>
 <h1 align="center">MailSender</h1>
 <p align="center"><strong>Управление рассылкой, очередью и почтовыми кампаниями</strong><br>Версия 2.2.0 · Веб-приложение для почтовых кампаний · 15.11.2026</p>
-<p align="center"><a href="https://mailsender.wdsr.ru/">Открыть систему</a> · <a href="https://github.com/pynikov/mailsender-prod/releases/tag/v2.2.0">Скачать установщик</a> · <a href="docs/INSTALL.md">Установка</a> · <a href="docs/INDEX.md">Документация</a></p>
+<p align="center"><a href="https://mailsender.wdsr.ru/"><strong>🚀 Открыть систему</strong></a> · <a href="https://github.com/pynikov/mailsender-prod/releases/tag/v2.2.0"><strong>📦 Скачать установщик</strong></a> · <a href="docs/INSTALL.md"><strong>🛠️ Установка</strong></a> · <a href="docs/INDEX.md"><strong>📚 Документация</strong></a></p>
 
 <a id="sections"></a>
 
 ### Разделы
 
 <table align="center" width="100%">
-<tr><td align="center" width="250"><a href="#overview">📌<br><strong>Описание приложения</strong></a></td><td align="center" width="250"><a href="#demo">🔑<br><strong>Демонстрация и доступы</strong></a></td><td align="center" width="250"><a href="#installation">🛠️<br><strong>Установка и обновление</strong></a></td><td align="center" width="250"><a href="#screens">💻<br><strong>Основные экраны</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#architecture">🧭<br><strong>Архитектура комплекса</strong></a></td><td align="center" width="250"><a href="#structure">📂<br><strong>Структура проекта</strong></a></td><td align="center" width="250"><a href="#public">🌐<br><strong>Публичная часть</strong></a></td><td align="center" width="250"><a href="#workspaces">👥<br><strong>Рабочее пространство</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#administration">🔐<br><strong>Установка и администрирование</strong></a></td><td align="center" width="250"><a href="#backend">🔧<br><strong>Серверная часть</strong></a></td><td align="center" width="250"><a href="#technologies">🧰<br><strong>Технологии разработки</strong></a></td><td align="center" width="250"><a href="#database">💾<br><strong>Модель данных</strong></a></td></tr>
-<tr><td align="center" width="250"><a href="#history">🕘<br><strong>История изменений</strong></a></td><td align="center" width="250"><a href="#docs">📚<br><strong>Документация</strong></a></td></tr>
+<tr>
+<td align="center" width="250"><a href="#overview"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/01-mobile.svg"><img src="docs/assets/menu/01.svg" width="160" alt="📌 Описание приложения"></picture></a></td>
+<td align="center" width="250"><a href="#demo"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/02-mobile.svg"><img src="docs/assets/menu/02.svg" width="160" alt="🔑 Демонстрация и доступ"></picture></a></td>
+<td align="center" width="250"><a href="#installation"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/03-mobile.svg"><img src="docs/assets/menu/03.svg" width="160" alt="🛠️ Установка и обновление"></picture></a></td>
+<td align="center" width="250"><a href="#screens"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/04-mobile.svg"><img src="docs/assets/menu/04.svg" width="160" alt="💻 Основные экраны"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="250"><a href="#architecture"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/05-mobile.svg"><img src="docs/assets/menu/05.svg" width="160" alt="🧭 Архитектура"></picture></a></td>
+<td align="center" width="250"><a href="#structure"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/06-mobile.svg"><img src="docs/assets/menu/06.svg" width="160" alt="📂 Структура проекта"></picture></a></td>
+<td align="center" width="250"><a href="#public"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/07-mobile.svg"><img src="docs/assets/menu/07.svg" width="160" alt="🌐 Публичная часть"></picture></a></td>
+<td align="center" width="250"><a href="#workspaces"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/08-mobile.svg"><img src="docs/assets/menu/08.svg" width="160" alt="👥 Рабочее пространство владельца"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="250"><a href="#administration"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/09-mobile.svg"><img src="docs/assets/menu/09.svg" width="160" alt="🔐 Администрирование"></picture></a></td>
+<td align="center" width="250"><a href="#backend"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/10-mobile.svg"><img src="docs/assets/menu/10.svg" width="160" alt="🔧 Серверная часть"></picture></a></td>
+<td align="center" width="250"><a href="#technologies"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/11-mobile.svg"><img src="docs/assets/menu/11.svg" width="160" alt="🧰 Технологии"></picture></a></td>
+<td align="center" width="250"><a href="#database"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/12-mobile.svg"><img src="docs/assets/menu/12.svg" width="160" alt="💾 Данные и связи"></picture></a></td>
+</tr>
+<tr>
+<td align="center" width="250"><a href="#history"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/13-mobile.svg"><img src="docs/assets/menu/13.svg" width="160" alt="🕘 История изменений"></picture></a></td>
+<td align="center" width="250"><a href="#docs"><picture><source media="(max-width:600px)" srcset="docs/assets/menu/14-mobile.svg"><img src="docs/assets/menu/14.svg" width="160" alt="📚 Документация"></picture></a></td>
+<td width="250" aria-hidden="true"></td>
+<td width="250" aria-hidden="true"></td>
+</tr>
 </table>
 <a id="description"></a>
 
@@ -28,6 +48,7 @@ MailSender помогает подготовить рассылку, прове�
 
 Подготовить отправителя и письмо → добавить согласованных получателей → проверить имитацию и предпросмотр → настроить ключ провайдера в приватной конфигурации → запустить обработку → сверить результаты и исключения.
 </details>
+
 
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -163,6 +184,53 @@ MailSender помогает подготовить рассылку, прове�
 
 ---
 
+
+### Панель владельца собственной установки
+
+Учебная установка версии 2.2.0: шесть рабочих разделов владельца с доступными действиями. Внешняя отправка отключена.
+
+<details><summary><strong>👤 Отправка — владелец</strong></summary>
+
+<p align="center"><a href="screenshots/2.2.0/owner/send-1440.png"><img src="screenshots/2.2.0/owner/send-1440.png" width="900" alt="MailSender 2.2.0 — Отправка владельца на отдельной учебной установке"></a></p>
+
+</details>
+
+<details><summary><strong>👤 Импорт — владелец</strong></summary>
+
+<p align="center"><a href="screenshots/2.2.0/owner/import-1440.png"><img src="screenshots/2.2.0/owner/import-1440.png" width="900" alt="MailSender 2.2.0 — Импорт владельца на отдельной учебной установке"></a></p>
+
+</details>
+
+<details><summary><strong>👤 Настройки — владелец</strong></summary>
+
+<p align="center"><a href="screenshots/2.2.0/owner/settings-1440.png"><img src="screenshots/2.2.0/owner/settings-1440.png" width="900" alt="MailSender 2.2.0 — Настройки владельца на отдельной учебной установке"></a></p>
+
+</details>
+
+<details><summary><strong>👤 Письмо — владелец</strong></summary>
+
+<p align="center"><a href="screenshots/2.2.0/owner/template-1440.png"><img src="screenshots/2.2.0/owner/template-1440.png" width="900" alt="MailSender 2.2.0 — Письмо владельца на отдельной учебной установке"></a></p>
+
+</details>
+
+<details><summary><strong>👤 Журнал и экспорт — владелец</strong></summary>
+
+<p align="center"><a href="screenshots/2.2.0/owner/logs-1440.png"><img src="screenshots/2.2.0/owner/logs-1440.png" width="900" alt="MailSender 2.2.0 — Журнал и экспорт владельца на отдельной учебной установке"></a></p>
+
+</details>
+
+<details><summary><strong>👤 Инструменты — владелец</strong></summary>
+
+<p align="center"><a href="screenshots/2.2.0/owner/tools-1440.png"><img src="screenshots/2.2.0/owner/tools-1440.png" width="900" alt="MailSender 2.2.0 — Инструменты владельца на отдельной учебной установке"></a></p>
+
+</details>
+
+[Все изображения, формы входа, подтверждения и мобильные экраны](docs/SCREENS.md) · [Карта интерфейса](docs/UI_MAP.json).
+
+<p align="right"><a href="#sections">↑ К разделам</a></p>
+
+---
+
 <a id="architecture"></a>
 
 ## 🧭 Архитектура комплекса
@@ -180,6 +248,7 @@ MailSender помогает подготовить рассылку, прове�
 <table width="100%"><thead><tr><th width="330">Область</th><th width="670">Доступ</th></tr></thead><tbody><tr><td>Главная и справка</td><td>Публичное чтение</td></tr><tr><td>Панель владельца</td><td>После проверки email и пароля</td></tr><tr><td>Публичная демонстрация</td><td>GET и HEAD; серверная блокировка записи</td></tr><tr><td>Приватные файлы</td><td>Файловый доступ PHP; запрет HTTP</td></tr><tr><td>Реальная отправка</td><td>Только своя копия: ключ + серверное разрешение + выключенная имитация</td></tr></tbody></table>
 
 </details>
+
 
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -205,6 +274,7 @@ MailSender помогает подготовить рассылку, прове�
 
 [Полный каталог HTTP-маршрутов](docs/ROUTES.md). Перемещение между вкладками не создаёт независимых кабинетов и не меняет роль пользователя.
 </details>
+
 
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -277,6 +347,7 @@ MailSender помогает подготовить рассылку, прове�
 </details>
 
 
+
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
@@ -295,6 +366,7 @@ MailSender помогает подготовить рассылку, прове�
 
 [Каталог функций](docs/FUNCTIONS.md) · [Ключи настроек и состояния](docs/SETTINGS.md) · [Маршруты](docs/ROUTES.md). Секретные значения в комплект не включены.
 </details>
+
 
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -320,6 +392,7 @@ PHP и его расширения используются из среды хо
 </details>
 
 
+
 <p align="right"><a href="#sections">↑ К разделам</a></p>
 
 ---
@@ -337,6 +410,7 @@ SQL-база и SQL-дамп не нужны. Схема показывает л
 
 [Очереди, журналы, индексы и приватная конфигурация](docs/DATA.md). [Все поля настроек и состояния](docs/SETTINGS.md).
 </details>
+
 
 
 <p align="right"><a href="#sections">↑ К разделам</a></p>
@@ -372,7 +446,7 @@ SQL-база и SQL-дамп не нужны. Схема показывает л
 
 ## 📚 Документация
 
-<table width="100%"><thead><tr><th width="330">Документ</th><th width="670">Назначение</th></tr></thead><tbody><tr><td><a href="docs/INDEX.md">Индекс документации</a></td><td>Все руководства и каталоги</td></tr><tr><td><a href="INSTALL.html">Установка</a></td><td>Требования, мастер и восстановление</td></tr><tr><td><a href="help.html">Руководство</a></td><td>Работа с разделами системы</td></tr><tr><td><a href="SECURITY.md">Безопасность</a></td><td>Правила доступа и сообщения об уязвимостях</td></tr><tr><td><a href="docs/SUPPLY.md">Состав выпуска</a></td><td>Архивы, подпись и контрольные суммы</td></tr></tbody></table>
+<table width="100%"><thead><tr><th width="330">Документ</th><th width="670">Назначение</th></tr></thead><tbody><tr><td><a href="docs/INDEX.md">Индекс документации</a></td><td>Все руководства и каталоги</td></tr><tr><td><a href="INSTALL.html"><strong>🛠️ Установка</strong></a></td><td>Требования, мастер и восстановление</td></tr><tr><td><a href="help.html">Руководство</a></td><td>Работа с разделами системы</td></tr><tr><td><a href="SECURITY.md">Безопасность</a></td><td>Правила доступа и сообщения об уязвимостях</td></tr><tr><td><a href="docs/SUPPLY.md">Состав выпуска</a></td><td>Архивы, подпись и контрольные суммы</td></tr></tbody></table>
 
 ---
 

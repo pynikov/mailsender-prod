@@ -56,6 +56,10 @@ PURPOSES={
 }
 
 def describe(path):
+    if '/menu/' in str(path).replace('\\','/') and str(path).endswith('.svg'):
+        import xml.etree.ElementTree as ET
+        _menu_title = ET.fromstring((ROOT/str(path)).read_bytes()).find('{http://www.w3.org/2000/svg}title')
+        return ('Мобильная графическая кнопка: ' if str(path).endswith('-mobile.svg') else 'Графическая кнопка: ') + (_menu_title.text or '')
     p=PurePosixPath(path)
     if path in PURPOSES:return PURPOSES[path]
     if p.name in PURPOSES:return PURPOSES[p.name]
@@ -93,7 +97,7 @@ text+=f'{len(files)} файлов, {len(dirs)} каталогов; корень 
 text+=table(['Каталог','Файлов прямо','Подкаталогов прямо','Файлов рекурсивно'],rows,[550,150,150,150])
 text+='\n## Полный каталог файлов\n\n'
 purposes={'.php':'Исполняемый PHP-компонент','.py':'Инструмент сборки или проверки','.md':'Постоянная документация','.svg':'Локальная графика','.jpg':'Оригинальный снимок интерфейса','.css':'Стили интерфейса','.js':'Клиентская логика','.json':'Машинный реестр','.html':'Самостоятельная HTML-страница'}
-text+=table(['Путь','Назначение'],[[f,describe(f)] for f in files],[650,350])
+text+=table(['Путь','Назначение'],[[f,describe(f)] for f in files],[330,670])
 payload={'product':'MailSender','version':'2.2.0','scope':'исходники Git; не подпись атрибуции и не хеш готового архива','file_count':len(files),'directory_count':len(dirs),'files':{f:hashlib.sha256((ROOT/f).read_bytes()).hexdigest() for f in files if f not in names},'generated_documents':{'docs/FILES.md':hashlib.sha256(text.encode('utf8')).hexdigest()}}
 outputs={'docs/FILES.md':text,'docs/RELEASE-MANIFEST.json':json.dumps(payload,ensure_ascii=False,indent=2)+'\n'}
 # Схемы строятся по тому же набору путей, что полный каталог.

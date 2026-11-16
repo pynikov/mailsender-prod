@@ -1,0 +1,165 @@
+{
+  "product": "MailSender",
+  "version": "2.2.0",
+  "roles": [
+    "Посетитель",
+    "Владелец",
+    "Установщик"
+  ],
+  "views": [
+    {
+      "id": "login",
+      "title": "Вход владельца",
+      "role": "Посетитель",
+      "source": "includes/entry.php",
+      "states": [
+        "Форма",
+        "Ошибка входа"
+      ],
+      "images": [
+        "screenshots/2.2.0/owner/login-desktop.png",
+        "screenshots/2.2.0/owner/login-error.png"
+      ]
+    },
+    {
+      "id": "send",
+      "title": "Отправка",
+      "role": "Владелец",
+      "source": "includes/page.php",
+      "client": "assets/app.js",
+      "states": [
+        "Пауза",
+        "Обработка",
+        "Пустая очередь",
+        "Ошибка запроса"
+      ],
+      "images": [
+        "screenshots/2.2.0/owner/empty-queue.png",
+        "screenshots/2.2.0/owner/send-1440.png",
+        "screenshots/2.2.0/owner/send-390.png",
+        "screenshots/2.2.0/send-desktop.jpg"
+      ]
+    },
+    {
+      "id": "import",
+      "title": "Импорт",
+      "role": "Владелец",
+      "source": "includes/page.php",
+      "client": "assets/app.js",
+      "states": [
+        "Форма",
+        "Ошибка формата",
+        "Результат импорта"
+      ],
+      "images": [
+        "screenshots/2.2.0/import-desktop.jpg",
+        "screenshots/2.2.0/owner/import-1440.png",
+        "screenshots/2.2.0/owner/import-390.png"
+      ]
+    },
+    {
+      "id": "settings",
+      "title": "Настройки",
+      "role": "Владелец",
+      "source": "includes/page.php",
+      "client": "assets/app.js",
+      "states": [
+        "Форма",
+        "Сохранение",
+        "Ошибка проверки"
+      ],
+      "images": [
+        "screenshots/2.2.0/owner/settings-1440.png",
+        "screenshots/2.2.0/owner/settings-390.png",
+        "screenshots/2.2.0/settings-desktop.jpg"
+      ]
+    },
+    {
+      "id": "template",
+      "title": "Письмо",
+      "role": "Владелец",
+      "source": "includes/page.php",
+      "client": "assets/app.js",
+      "states": [
+        "Форма",
+        "Предпросмотр широкий",
+        "Предпросмотр мобильный"
+      ],
+      "images": [
+        "screenshots/2.2.0/owner/preview-desktop.png",
+        "screenshots/2.2.0/owner/preview-mobile.png",
+        "screenshots/2.2.0/owner/template-1440.png",
+        "screenshots/2.2.0/owner/template-390.png",
+        "screenshots/2.2.0/preview-mobile.jpg",
+        "screenshots/2.2.0/template-desktop.jpg"
+      ]
+    },
+    {
+      "id": "logs",
+      "title": "Журнал и экспорт",
+      "role": "Владелец",
+      "source": "includes/page.php",
+      "client": "assets/app.js",
+      "states": [
+        "Просмотр",
+        "Экспорт"
+      ],
+      "images": [
+        "screenshots/2.2.0/logs-desktop.jpg",
+        "screenshots/2.2.0/owner/logs-1440.png",
+        "screenshots/2.2.0/owner/logs-390.png"
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Инструменты",
+      "role": "Владелец",
+      "source": "includes/page.php",
+      "client": "assets/app.js",
+      "states": [
+        "Обзор",
+        "Подтверждение доменных пауз",
+        "Подтверждение повторного обхода",
+        "Подтверждение распределения",
+        "Незавершённая отправка",
+        "Подтверждение результата доставки"
+      ],
+      "images": [
+        "screenshots/2.2.0/owner/confirm-cursor.png",
+        "screenshots/2.2.0/owner/confirm-domain.png",
+        "screenshots/2.2.0/owner/confirm-redistribute.png",
+        "screenshots/2.2.0/owner/tools-1440.png",
+        "screenshots/2.2.0/owner/tools-390.png",
+        "screenshots/2.2.0/tools-desktop.jpg",
+        "screenshots/2.2.0/tools-mobile.jpg"
+      ]
+    },
+    {
+      "id": "installer",
+      "title": "Установка",
+      "role": "Установщик",
+      "source": "includes/installer-view.php",
+      "states": [
+        "Начало",
+        "Требования",
+        "Настройки",
+        "Владелец",
+        "Проверка",
+        "Завершение"
+      ],
+      "images": [
+        "screenshots/2.2.0/install-owner.jpg",
+        "screenshots/2.2.0/install-requirements.jpg",
+        "screenshots/2.2.0/install-settings.jpg",
+        "screenshots/2.2.0/install-welcome.jpg"
+      ]
+    }
+  ],
+  "sources": {
+    "index.php": "fa3c576db83ff17706dd83d80a0c1c56031f18e72cd4390f11d2923f63f61183",
+    "includes/page.php": "df61c151a1ec4462d3797339c8a09a7bebe07ac945065fc623fa19188d44b72e",
+    "includes/entry.php": "9b85fb534158ff25cf37d27aec265ab90e9d8650f7e44e3f147e37af23f36052",
+    "includes/engine.php": "d270cf48e222f24350199d014b5cc3eb2552504a73b7ee7176047a338eb4b862",
+    "assets/app.js": "6e7044debb97becf2eebf38b99d39415cd7b836fa01f39bcdac10b567c6d81ba"
+  }
+}
