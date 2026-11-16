@@ -91,7 +91,7 @@ for directory in ['.']+dirs:
     prefix='' if directory=='.' else directory+'/'
     rows.append([directory,sum(str(PurePosixPath(f).parent)==directory for f in files),sum(str(PurePosixPath(d).parent)==directory for d in dirs),sum(f.startswith(prefix) for f in files)])
 def table(headers,rows,widths):
-    return '<table width="100%"><thead><tr>'+''.join(f'<th align="left" width="{w}">{h}</th>' for h,w in zip(headers,widths))+'</tr></thead><tbody>\n'+'\n'.join('<tr>'+''.join('<td>'+html.escape(str(c))+'</td>' for c in row)+'</tr>' for row in rows)+'\n</tbody></table>\n'
+    return '<table width="100%"><thead><tr>'+''.join(f'<th align="left" width="{w}">{h}</th>' for h,w in zip(headers,widths))+'</tr></thead><tbody>\n'+'\n'.join('<tr>'+''.join(('<td align="right" valign="top">' if str(c).isdecimal() else '<td align="left" valign="top">')+html.escape(str(c))+'</td>' for c in row)+'</tr>' for row in rows)+'\n</tbody></table>\n'
 text='# Структура исходников MailSender\n\n[Индекс](INDEX.md) · [Обзор](../README.md)\n\n'
 text+=f'{len(files)} файлов, {len(dirs)} каталогов; корень отдельно. Прямые и рекурсивные количества определены по Git и неигнорируемым кандидатам. Рабочие конфигурации, получатели, журналы и архивы поставки не учитываются.\n\n'
 text+=table(['Каталог','Файлов прямо','Подкаталогов прямо','Файлов рекурсивно'],rows,[550,150,150,150])
